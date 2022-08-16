@@ -34,6 +34,8 @@ Test and identifying components that rely on SvelteKit-specific features, discus
 
 ### Major SvelteKit Update (coming soon)
 
+[https://github.com/Brain-Bones/skeleton/issues/96](https://github.com/Brain-Bones/skeleton/issues/96)
+
 Rich Harris and the SvelteKit team have [provided a detailed discussion thread](https://github.com/sveltejs/kit/discussions/5748) covering notable upcoming breaking changes for the framework. Their goal is to reduce pain points prior to the v1.0 launch. Thankfully Skeleton should be minimally impacted, with only a handful of updates to the documentation website required. We should update asap to ensure we’re prepared for the future.
 
 - `load api` - should only affect async data table component doc example
