@@ -55,7 +55,7 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 
 Improvements targeting the documentation website:
 
-- SEO - improve natural search traffic (meta head elements, etc)
+- ~SEO - improve natural search traffic (meta head elements, etc)~ - via [#99](https://github.com/Brain-Bones/skeleton/issues/99)
 - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
 - Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))
 - Table of Contents - make it easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
