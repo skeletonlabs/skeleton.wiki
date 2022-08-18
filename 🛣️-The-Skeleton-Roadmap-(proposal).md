@@ -20,19 +20,19 @@ Join the discussion linked above if any of the following apply to you:
 
 These are the most pressing items and should be addressed as soon as possible.
 
-### Accessibility (a11y)
+### ~Accessibility (a11y)~ - READY TO TEST
 
 [https://github.com/Brain-Bones/skeleton/issues/41](https://github.com/Brain-Bones/skeleton/issues/41)
 
 The goal is to improve a11y for each and every existing component. The goal is to meet or exceed all available ARIA guidelines. This will be a rolling process that may be handled over the course of several updates.
 
-### Decouple From SvelteKit
+### ~Decouple From SvelteKit~ - READY TO TEST
 
 [https://github.com/Brain-Bones/skeleton/issues/68](https://github.com/Brain-Bones/skeleton/issues/68)
 
 Test and identifying components that rely on SvelteKit-specific features, discuss solutions for modifying and/or replacing said features, then implement all proposed changes.
 
-### Major SvelteKit Update (coming soon)
+### ~Major SvelteKit Update~  - READY TO TEST
 
 [https://github.com/Brain-Bones/skeleton/issues/96](https://github.com/Brain-Bones/skeleton/issues/96)
 
