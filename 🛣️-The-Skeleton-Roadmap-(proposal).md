@@ -77,7 +77,7 @@ Improvements and extensions to themes.
 
 Improvements to existing components and utilities.
 
-- !Hover Styles - default to hover brightness 110% (brighter) instead of 90% (darker)! - via [124](https://github.com/Brain-Bones/skeleton/issues/124)
+- ~Hover Styles - default to hover brightness 110% (brighter) instead of 90% (darker)~ - via [124](https://github.com/Brain-Bones/skeleton/issues/124)
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
 - Alerts - a minor design update to match Skeleton homepage alert
 - Vitest Config - review options to improve the Vitest config, especially for [jsdom](https://vitest.dev/guide/features.html#mocking)
