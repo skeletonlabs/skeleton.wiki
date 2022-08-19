@@ -77,11 +77,11 @@ Improvements and extensions to themes.
 
 Improvements to existing components and utilities.
 
-- Hover Styles - default to hover brightness 110% (brighter) instead of 90% (darker)
+- !Hover Styles - default to hover brightness 110% (brighter) instead of 90% (darker)! - via [124](https://github.com/Brain-Bones/skeleton/issues/124)
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
-- Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
-- Vitest Config - review options to improve the Vitest config, especially for [jsdom](https://vitest.dev/guide/features.html#mocking)
 - Alerts - a minor design update to match Skeleton homepage alert
+- Vitest Config - review options to improve the Vitest config, especially for [jsdom](https://vitest.dev/guide/features.html#mocking)
+- Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
 - Conic Gradient - nearly complete, just needs to support color prop values
 - Dialogs/Toasts - visually display queued notifications
 - Code Block - implement the “copy button” component
