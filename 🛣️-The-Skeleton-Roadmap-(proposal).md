@@ -45,7 +45,7 @@ Rich Harris and the SvelteKit team have [provided a detailed discussion thread](
 
 These are miscellaneous improvements to the Skeleton project as a whole.
 
-- Scheduled Releases - regular/scheduled releases. Most likely every 2 weeks
+- Scheduled Releases - regular/scheduled releases. Most likely every 1-2 weeks
 - README - add banner graphic, improve and extend info
 - `/libs` Structure - organize public/doc components, utils, themes, etc.
 - Sponsorship - continue to add additional sponsor and donation services
