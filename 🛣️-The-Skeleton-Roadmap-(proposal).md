@@ -57,7 +57,7 @@ Improvements targeting the documentation website:
 
 - ~SEO - improve natural search traffic (meta head elements, etc)~ - via [#99](https://github.com/Brain-Bones/skeleton/issues/99)
 - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
-- Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))
+- ~Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))~ via [#143](https://github.com/Brain-Bones/skeleton/issues/143)
 - Table of Contents - make it easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
 - Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
 - Design Refresh - minor design update to improve navigation and UX
