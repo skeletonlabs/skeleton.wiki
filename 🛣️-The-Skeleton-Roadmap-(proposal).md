@@ -68,8 +68,8 @@ Improvements targeting the documentation website:
 
 Improvements and extensions to themes.
 
-- Provide via Package - allow for direct import from NPM package (add to /lib)
-- Modular Stylesheets - separate/shareable Tailwind stylesheets for Typography, Forms, etc.
+- ~Provide via Package - allow for direct import from NPM package (add to /lib)~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
+- ~Modular Stylesheets - separate/shareable Tailwind stylesheets for Typography, Forms, etc.~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
 - Theme Previews - allow users to preview themes immediately ([example](https://github.com/saadeghi/theme-change))
 - More Curated Presets - add more presets; generated with [theme generator](https://skeleton.brainandbonesllc.com/guides/themes)
 
