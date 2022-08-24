@@ -16,38 +16,21 @@ Join the discussion linked above if any of the following apply to you:
 - If there is major feature or improvement absent from this document.
 - You would like to volunteer and contribute to any proposed task.
 
-## Critical
-
-These are the most pressing items and should be addressed as soon as possible.
-
-### ~Accessibility (a11y)~ - READY TO TEST
-
-[https://github.com/Brain-Bones/skeleton/issues/41](https://github.com/Brain-Bones/skeleton/issues/41)
-
-The goal is to improve a11y for each and every existing component. The goal is to meet or exceed all available ARIA guidelines. This will be a rolling process that may be handled over the course of several updates.
-
-### ~Decouple From SvelteKit~ - READY TO TEST
-
-[https://github.com/Brain-Bones/skeleton/issues/68](https://github.com/Brain-Bones/skeleton/issues/68)
-
-Test and identifying components that rely on SvelteKit-specific features, discuss solutions for modifying and/or replacing said features, then implement all proposed changes.
-
-### ~Major SvelteKit Update~  - READY TO TEST
-
-[https://github.com/Brain-Bones/skeleton/issues/96](https://github.com/Brain-Bones/skeleton/issues/96)
-
-Rich Harris and the SvelteKit team have [provided a detailed discussion thread](https://github.com/sveltejs/kit/discussions/5748) covering notable upcoming breaking changes for the framework. Their goal is to reduce pain points prior to the v1.0 launch. Thankfully Skeleton should be minimally impacted, with only a handful of updates to the documentation website required. We should update asap to ensure we’re prepared for the future.
-
-- `load api` - should only affect async data table component doc example
-- `routing` - will affect the all doc routes, but changes seem reasonable
-
 ## General
 
 These are miscellaneous improvements to the Skeleton project as a whole.
 
+- ~Accessibility (a11y)~ - via [https://github.com/Brain-Bones/skeleton/issues/41](https://github.com/Brain-Bones/skeleton/issues/41)
+- ~Decouple From SvelteKit~ - via [https://github.com/Brain-Bones/skeleton/issues/68](https://github.com/Brain-Bones/skeleton/issues/68)
+- ~Major SvelteKit Update~  - via [https://github.com/Brain-Bones/skeleton/issues/96](https://github.com/Brain-Bones/skeleton/issues/96)
 - Scheduled Releases - regular/scheduled releases. Most likely every 1-2 weeks
+- Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))
+- Investigate support for Skeleton + Daisy UI
+- Invesgitate support for Skeleton + Flowbite
+- New brand logo for the Skeleton project
 - README - add banner graphic, improve and extend info
 - `/libs` Structure - organize public/doc components, utils, themes, etc.
+- Improved state management ([reference](https://joyofcode.xyz/svelte-state-management))
 - Sponsorship - continue to add additional sponsor and donation services
 - I18n/RTL Support - far reaching and best aimed for post-v1.0
 
@@ -57,11 +40,12 @@ Improvements targeting the documentation website:
 
 - ~SEO - improve natural search traffic (meta head elements, etc)~ - via [#99](https://github.com/Brain-Bones/skeleton/issues/99)
 - ~Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))~ via [#143](https://github.com/Brain-Bones/skeleton/issues/143)
-- Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
-- Table of Contents - make it easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
-- Support for Tailwind alternatives ([windi](https://windicss.org/) | unocss)
-- Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
-- Design Refresh - minor design update to improve navigation and UX
+- Improve component docs that support `$$restProps`
+- Docs site design refresh:
+    - Improve navigation, layout, and UX
+    - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
+    - Table of Contents - easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
+    - Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
 - Tutorials / Videos - these age quickly so best when things are stable; post-v1.0
 - Blog - allows for long-form content (headless: Dev.to, Ghost, etc)
 
@@ -81,7 +65,7 @@ Improvements to existing components and utilities.
 - ~Hover Styles - default to hover brightness 110% (brighter) instead of 90% (darker)~ - via [124](https://github.com/Brain-Bones/skeleton/issues/124)
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
 - ~Alerts - a minor design update to match Skeleton homepage alert~ - via [141](https://github.com/Brain-Bones/skeleton/issues/141)
-- Vitest Config - review options to improve the Vitest config, especially for [jsdom](https://vitest.dev/guide/features.html#mocking)
+- ~Vitest Config~ - review options to improve the Vitest config - via [144](https://github.com/Brain-Bones/skeleton/issues/144) | [146](https://github.com/Brain-Bones/skeleton/issues/146)
 - Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
 - Conic Gradient - nearly complete, just needs to support color prop values
 - Dialogs/Toasts - visually display queued notifications
@@ -93,7 +77,7 @@ Improvements to existing components and utilities.
 Implement additional components to the library.
 
 - Copy Button ([example](https://mantine.dev/core/copy-button/)) - copies any provided data/text to clipboard
-- File Button ([example](https://mantine.dev/core/file-button/)) - open file picker with a button
+- File Button + Dropzone ([example](https://mantine.dev/core/file-button/)) - open file picker button plus drag/drop area
 - Keys ([example](https://mantine.dev/core/kbd/)) - visual reference for keyboard shortcuts
 - Swapper ([example](https://daisyui.com/components/swap/)) - toggles between two `<slot>` contents
 - Skeleton/Placeholder ([example](https://bootstrap-vue.org/docs/components/skeleton)) - text load state placeholders
