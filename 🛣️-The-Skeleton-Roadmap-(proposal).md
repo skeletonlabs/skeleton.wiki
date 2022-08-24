@@ -6,8 +6,6 @@ The goal is to foster discussion with the community, allow us to gather feedback
 - Post-v1.0
 - Future/Whenever
 
--[x] this works?
-
 ## Let Your Voice Be Heard!
 
 🔗 [Join the Discussion!](https://github.com/Brain-Bones/skeleton/discussions/79)
