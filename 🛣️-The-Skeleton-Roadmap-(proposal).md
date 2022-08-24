@@ -20,9 +20,10 @@ Join the discussion linked above if any of the following apply to you:
 
 These are miscellaneous improvements to the Skeleton project as a whole.
 
-- ~Accessibility (a11y)~ - via [41](https://github.com/Brain-Bones/skeleton/issues/41)
+- ~Accessibility (a11y) - non/visual ~ - via [41](https://github.com/Brain-Bones/skeleton/issues/41)
 - ~Decouple From SvelteKit~ - via [68](https://github.com/Brain-Bones/skeleton/issues/68)
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
+- Accessibility (a11y) for visual and color
 - Scheduled Releases - regular/scheduled releases. Most likely every 1-2 weeks
 - Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))
 - Investigate support for Skeleton + Daisy UI
