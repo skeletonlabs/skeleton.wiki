@@ -23,8 +23,8 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Accessibility (a11y) - focus/keyboard/ARIA~ - via [41](https://github.com/Brain-Bones/skeleton/issues/41)
 - ~Decouple From SvelteKit~ - via [68](https://github.com/Brain-Bones/skeleton/issues/68)
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
-- Accessibility (a11y) for visual disabilities and color contrast
-- Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))
+- Accessibility (a11y) for visual disabilities and color contrast - via [151](https://github.com/Brain-Bones/skeleton/issues/151)
+- Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/)) - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
 - Investigate support for Skeleton + Daisy UI
 - Invesgitate support for Skeleton + Flowbite
 - Design a new and unique brand logo for the Skeleton project
@@ -66,7 +66,7 @@ Improvements to existing components and utilities.
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
 - ~Alerts - a minor design update to match Skeleton homepage alert~ - via [141](https://github.com/Brain-Bones/skeleton/issues/141)
 - ~Vitest Config - review options to improve the Vitest config~ - via [144](https://github.com/Brain-Bones/skeleton/issues/144) | [146](https://github.com/Brain-Bones/skeleton/issues/146)
-- Improved automated test coverage and testing "depth"
+- Improved automated test coverage and testing "depth" - via [150](https://github.com/Brain-Bones/skeleton/issues/150)
 - Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
 - Conic Gradient - nearly complete, just needs to support color prop values
 - Dialogs/Toasts - visually display queued notifications
