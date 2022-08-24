@@ -66,6 +66,7 @@ Improvements to existing components and utilities.
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
 - ~Alerts - a minor design update to match Skeleton homepage alert~ - via [141](https://github.com/Brain-Bones/skeleton/issues/141)
 - ~Vitest Config~ - review options to improve the Vitest config - via [144](https://github.com/Brain-Bones/skeleton/issues/144) | [146](https://github.com/Brain-Bones/skeleton/issues/146)
+- Improved automated test coverage and testing "depth"
 - Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
 - Conic Gradient - nearly complete, just needs to support color prop values
 - Dialogs/Toasts - visually display queued notifications
