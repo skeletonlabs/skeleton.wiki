@@ -24,11 +24,10 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Decouple From SvelteKit~ - via [68](https://github.com/Brain-Bones/skeleton/issues/68)
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
 - Accessibility (a11y) for visual disabilities and color contrast
-- Scheduled Releases - regular/scheduled releases. Most likely every 1-2 weeks
 - Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))
 - Investigate support for Skeleton + Daisy UI
 - Invesgitate support for Skeleton + Flowbite
-- New brand logo for the Skeleton project
+- Design a new and unique brand logo for the Skeleton project
 - README - add banner graphic, improve and extend info
 - `/libs` Structure - organize public/doc components, utils, themes, etc.
 - Improved state management ([reference](https://joyofcode.xyz/svelte-state-management))
