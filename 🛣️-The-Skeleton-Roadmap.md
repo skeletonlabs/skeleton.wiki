@@ -25,13 +25,11 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
 - Accessibility (a11y) for visual disabilities and color contrast - via [151](https://github.com/Brain-Bones/skeleton/issues/151)
 - Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/)) - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
-- Investigate support for Skeleton + Daisy UI
-- Invesgitate support for Skeleton + Flowbite
+- ~Investigate support for Skeleton + Daisy UI~ - See Docs > Comparison
+- ~Invesgitate support for Skeleton + Flowbite~ - See Docs > Comparison
 - Design a new and unique brand logo for the Skeleton project
 - README - add banner graphic, improve and extend info
-- `/libs` Structure - organize public/doc components, utils, themes, etc.
 - Improved state management ([reference](https://joyofcode.xyz/svelte-state-management))
-- Sponsorship - continue to add additional sponsor and donation services
 - I18n/RTL Support - far reaching and best aimed for post-v1.0
 
 ## Documentation
@@ -42,7 +40,7 @@ Improvements targeting the documentation website:
 - ~Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))~ via [#143](https://github.com/Brain-Bones/skeleton/issues/143)
 - Improve component docs that support `$$restProps`
 - Docs site design refresh:
-    - Improve navigation, layout, and UX
+    - ~Improve navigation, layout, and UX~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
     - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
     - Table of Contents - easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
     - Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
