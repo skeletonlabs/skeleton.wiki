@@ -80,8 +80,8 @@ Implement additional components to the library.
 - Keys ([example](https://mantine.dev/core/kbd/)) - visual reference for keyboard shortcuts
 - Swapper ([example](https://daisyui.com/components/swap/)) - toggles between two `<slot>` contents
 - Skeleton/Placeholder ([example](https://bootstrap-vue.org/docs/components/skeleton)) - text load state placeholders
-- App Bar ([example](https://mui.com/material-ui/react-app-bar/)) - top bar for page header
-- App Shells ([example](https://mantine.dev/core/app-shell/)) - supports multiple responsive layouts
+- ~App Bar ([example](https://mui.com/material-ui/react-app-bar/)) - top bar for page header~ - via [168](https://github.com/Brain-Bones/skeleton/issues/168)
+- ~App Shells ([example](https://mantine.dev/core/app-shell/)) - supports multiple responsive layouts~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
 - Color Picker ([example](https://mantine.dev/core/color-picker/)) - color mixer; import/export hex, rgba, hsl, etc.
 - Countdown ([example](https://dribbble.com/shots/14483761-Timer)) - visualize amount/time remaining
 
