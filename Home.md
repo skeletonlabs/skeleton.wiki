@@ -1,3 +1,13 @@
-## Navigate
+# Welcome to the Skeleton wiki
 
-* [Roadmap](https://github.com/Brain-Bones/skeleton/wiki/%F0%9F%9B%A3%EF%B8%8F-The-Skeleton-Roadmap-(proposal))
+Here you'll find useful information about the project. Including our project roadmap, as well as extra instruction for testers. use the right-hand sidebar to navigate each section.
+
+## Roadmap Discussion
+
+If you have a question, comment, or suggestion for the roadmap. Add it here:
+https://github.com/Brain-Bones/skeleton/discussions/79
+
+## More Support
+
+For all other inquiries, please reach out on the Discord:
+https://discord.gg/EXqV7W8MtY
