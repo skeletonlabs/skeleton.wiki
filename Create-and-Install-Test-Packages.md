@@ -11,7 +11,7 @@ This will create a `.tgz` file.
 3. Run `cd package` to move into the package directory
 4. Run `npm pack` to generate the `.tgz` file
 5. Run `cd ..` to move back to your root directory
-6. The `.tgz` file can be found via your file browser in the /package directory
+6. The `.tgz` file can be found via your file browser in the `/package` directory
 
 ## Install a Tarball Package
 
