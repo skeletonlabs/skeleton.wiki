@@ -20,7 +20,7 @@ This will create a `.tgz` file.
 When you're prompted to install the Skeleton Package (via NPM install), instead do the following:
 
 1. Drop the `.tgz` file in the root of your project.
-2. In your terminal, run `npm install {nameOfTarballPackage}.tgz` (TIP: use TAB key to autocomplete this name)
+2. In your terminal, run `npm install {nameOfTarballPackage}.tgz --save-dev` (TIP: use TAB key to autocomplete this name)
 3. You'll note your `package.json` will list this version of the package installed as a depdency
 4. Continue with other setup and install instructions for Skeleton for your framework for choice.
 
