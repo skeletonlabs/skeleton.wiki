@@ -71,8 +71,6 @@ Improvements to existing components and utilities.
 - Toasts - visually display queued toasts - via [198](https://github.com/Brain-Bones/skeleton/issues/198)
 - Code Block - implement the “copy button” component - via [204](https://github.com/Brain-Bones/skeleton/issues/204)
 - Animations - improve animations and transitions for all relevant components - via [194](https://github.com/Brain-Bones/skeleton/issues/194)
-- Improve Tooltips - using actions with or in place of the component - via [195](https://github.com/Brain-Bones/skeleton/issues/195)
-- Improve Menus - using actions with or in place of the component - via [196](https://github.com/Brain-Bones/skeleton/issues/196)
 
 ## Components
 
@@ -87,9 +85,12 @@ Implement additional components to the library.
 
 ## Actions
 
+Make use of Svelte Actions (aka directives) for these features.
+
 - Copy to Clipboard ([example](https://mantine.dev/core/copy-button/)) - copies any provided data/text to clipboard - via [199](https://github.com/Brain-Bones/skeleton/issues/199)
 - File Button + Dropzone ([example](https://mantine.dev/core/file-button/)) - open file picker button plus drag/drop area - via [201](https://github.com/Brain-Bones/skeleton/issues/201)
-
+- Improve Tooltips - using actions with or in place of the component - via [195](https://github.com/Brain-Bones/skeleton/issues/195)
+- Improve Menus - using actions with or in place of the component - via [196](https://github.com/Brain-Bones/skeleton/issues/196)
 
 ## Utilities
 
