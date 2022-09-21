@@ -82,6 +82,7 @@ Implement additional components to the library.
 - Swapper ([example](https://daisyui.com/components/swap/)) - toggles between two `<slot>` contents - via [202](https://github.com/Brain-Bones/skeleton/issues/202)
 - Skeleton/Placeholder ([example](https://bootstrap-vue.org/docs/components/skeleton)) - text load state placeholders - via [205](https://github.com/Brain-Bones/skeleton/issues/205)
 - Timer ([example](https://dribbble.com/shots/14483761-Timer)) - visualize amount/time remaining - via [206](https://github.com/Brain-Bones/skeleton/issues/206)
+- Chips ([Example](https://material.io/components/chips#types) - have various configurations for selection and toggle
 
 ## Actions
 
