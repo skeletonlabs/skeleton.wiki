@@ -25,7 +25,6 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
 - ~Investigate support for Skeleton + Daisy UI~ - See Docs > Comparison
 - ~Invesgitate support for Skeleton + Flowbite~ - See Docs > Comparison
-- Tailwind Config - review options to reduce onboarding steps ([issue](https://github.com/tailwindlabs/tailwindcss/discussions/7720))
 - Accessibility (a11y) for visual disabilities and color contrast - via [151](https://github.com/Brain-Bones/skeleton/issues/151)
 - Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/)) - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
 - Design a new and unique brand logo for the Skeleton project
@@ -39,7 +38,7 @@ Improvements targeting the documentation website:
 
 - ~SEO - improve natural search traffic (meta head elements, etc)~ - via [#99](https://github.com/Brain-Bones/skeleton/issues/99)
 - ~Compare to X - detail how Skeleton compares to other UI libraries ([example](https://vitest.dev/guide/comparisons.html))~ via [#143](https://github.com/Brain-Bones/skeleton/issues/143)
-- Improve component docs that support `$$restProps`
+- ~Improve component docs that support `$$restProps`~
 - Docs site design refresh:
     - ~Improve navigation, layout, and UX~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
     - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
@@ -54,7 +53,8 @@ Improvements and extensions to themes.
 
 - ~Provide via Package - allow for direct import from NPM package (add to /lib)~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
 - ~Modular Stylesheets - separate/shareable Tailwind stylesheets for Typography, Forms, etc.~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
-- Theme Previews - allow users to preview themes immediately ([example](https://github.com/saadeghi/theme-change))
+- ~Theme Picker + Previews - allow users to preview preset themes immediately~ - via [282](https://github.com/Brain-Bones/skeleton/pull/282)
+- ~Theme Generator Overhaul~ - overhaul and combine into a single component via [278](https://github.com/Brain-Bones/skeleton/pull/278)
 - More Curated Presets - add more presets; generated with [theme generator](https://skeleton.brainandbonesllc.com/guides/themes)
 
 ## Improvements
@@ -66,11 +66,11 @@ Improvements to existing components and utilities.
 - ~Alerts - a minor design update to match Skeleton homepage alert~ - via [141](https://github.com/Brain-Bones/skeleton/issues/141)
 - ~Vitest Config - review options to improve the Vitest config~ - via [144](https://github.com/Brain-Bones/skeleton/issues/144) | [146](https://github.com/Brain-Bones/skeleton/issues/146)
 - Improved automated test coverage and testing "depth" - via [150](https://github.com/Brain-Bones/skeleton/issues/150)
-- Conic Gradient - nearly complete, just needs to support color prop values - via [203](https://github.com/Brain-Bones/skeleton/issues/203)
+- ~Conic Gradient - nearly complete, just needs to support color prop values~ - via [203](https://github.com/Brain-Bones/skeleton/issues/203)
+- ~Code Block - implement the “copy button” component~ - via [204](https://github.com/Brain-Bones/skeleton/issues/204)
 - Dialogs - visually display queue dialogs - via [197](https://github.com/Brain-Bones/skeleton/issues/197)
 - Toasts - visually display queued toasts - via [198](https://github.com/Brain-Bones/skeleton/issues/198)
-- Code Block - implement the “copy button” component - via [204](https://github.com/Brain-Bones/skeleton/issues/204)
-- Animations - improve animations and transitions for all relevant components - via [194](https://github.com/Brain-Bones/skeleton/issues/194)
+- Animations - improve animations and transitions for all relevant components
 
 ## Components
 
@@ -78,7 +78,7 @@ Implement additional components to the library.
 
 - ~App Bar ([example](https://mui.com/material-ui/react-app-bar/)) - top bar for page header~ - via [168](https://github.com/Brain-Bones/skeleton/issues/168)
 - ~App Shells ([example](https://mantine.dev/core/app-shell/)) - supports multiple responsive layouts~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
-- Keys ([example](https://mantine.dev/core/kbd/)) - visual reference for keyboard shortcuts - via [200](https://github.com/Brain-Bones/skeleton/issues/200)
+- ~Keys ([example](https://mantine.dev/core/kbd/)) - visual reference for keyboard shortcuts~ - via [200](https://github.com/Brain-Bones/skeleton/issues/200)
 - Swapper ([example](https://daisyui.com/components/swap/)) - toggles between two `<slot>` contents - via [202](https://github.com/Brain-Bones/skeleton/issues/202)
 - Skeleton/Placeholder ([example](https://bootstrap-vue.org/docs/components/skeleton)) - text load state placeholders - via [205](https://github.com/Brain-Bones/skeleton/issues/205)
 - Timer ([example](https://dribbble.com/shots/14483761-Timer)) - visualize amount/time remaining - via [206](https://github.com/Brain-Bones/skeleton/issues/206)
@@ -88,10 +88,10 @@ Implement additional components to the library.
 
 Make use of Svelte Actions (aka directives) for these features.
 
-- Copy to Clipboard ([example](https://mantine.dev/core/copy-button/)) - copies any provided data/text to clipboard - via [199](https://github.com/Brain-Bones/skeleton/issues/199)
-- File Button + Dropzone ([example](https://mantine.dev/core/file-button/)) - open file picker button plus drag/drop area - via [201](https://github.com/Brain-Bones/skeleton/issues/201)
-- Improve Tooltips - using actions with or in place of the component - via [195](https://github.com/Brain-Bones/skeleton/issues/195)
-- Improve Menus - using actions with or in place of the component - via [196](https://github.com/Brain-Bones/skeleton/issues/196)
+- ~Copy to Clipboard ([example](https://mantine.dev/core/copy-button/))~ - copies any provided data/text to clipboard - via [199](https://github.com/Brain-Bones/skeleton/issues/199)
+- ~File Button + Dropzone ([example](https://mantine.dev/core/file-button/)) - open file picker button plus drag/drop area - via~ [201](https://github.com/Brain-Bones/skeleton/issues/201)
+- ~Improve Tooltips - using actions with or in place of the component~ - via [195](https://github.com/Brain-Bones/skeleton/issues/195)
+- ~Improve Menus - using actions with or in place of the component~ - via [196](https://github.com/Brain-Bones/skeleton/issues/196)
 
 ## Utilities
 
