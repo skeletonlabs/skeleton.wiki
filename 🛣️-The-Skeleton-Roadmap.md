@@ -54,7 +54,7 @@ Improvements and extensions to themes.
 - ~Modular Stylesheets - separate/shareable Tailwind stylesheets for Typography, Forms, etc.~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
 - ~Theme Picker + Previews - allow users to preview preset themes immediately~ - via [282](https://github.com/Brain-Bones/skeleton/pull/282)
 - ~Theme Generator Overhaul~ - overhaul and combine into a single component via [278](https://github.com/Brain-Bones/skeleton/pull/278)
-- More Curated Presets - add more presets; generated with [theme generator](https://skeleton.brainandbonesllc.com/guides/themes)
+- More Curated Presets - add more presets; generated with [theme generator](https://www.skeleton.dev/guides/themes/generator)
 
 ## Improvements
 
