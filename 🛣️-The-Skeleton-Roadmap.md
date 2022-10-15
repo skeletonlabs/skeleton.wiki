@@ -69,7 +69,7 @@ Improvements to existing components and utilities.
 - ~Code Block - implement the “copy button” component~ - via [204](https://github.com/Brain-Bones/skeleton/issues/204)
 - Dialogs - visually display queue dialogs - via [197](https://github.com/Brain-Bones/skeleton/issues/197)
 - Toasts - visually display queued toasts - via [198](https://github.com/Brain-Bones/skeleton/issues/198)
-- Animations - improve animations and transitions for all relevant components
+- Animations - improve animations and transitions for all relevant components - via [374](https://github.com/Brain-Bones/skeleton/issues/374)
 
 ## Components
 
