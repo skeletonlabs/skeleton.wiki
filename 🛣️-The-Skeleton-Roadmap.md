@@ -41,8 +41,8 @@ Improvements targeting the documentation website:
 - Docs site design refresh:
     - ~Improve navigation, layout, and UX~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
     - ~Doc improvements import snippet, Github links for comp/docs~ - via [#302](https://github.com/Brain-Bones/skeleton/issues/302)
-    - Table of Contents - easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
-    - Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
+    - Table of Contents - easier to navigate individual doc pages  - via [357](https://github.com/Brain-Bones/skeleton/issues/357)
+    - Site Search - via [Angolia](https://www.algolia.com/)
 - Tutorials / Videos - these age quickly so best when things are stable; post-v1.0
 - Blog - allows for long-form content (headless: Dev.to, Ghost, etc)
 
@@ -100,9 +100,9 @@ Implement additional utility features to the library. Utilities are features tha
 
 > Contributors: please review with core maintainers before proceeding.
 
-- Color Picker ([example](https://mantine.dev/core/color-picker/)) - color mixer; import/export hex, rgba, hsl, etc.
-- Autocomplete ([example](https://mantine.dev/core/autocomplete/)) - provide typeahead suggestions for inputs, etc.
-- Transitions ([css](https://svelte.dev/tutorial/custom-css-transitions), [js](https://svelte.dev/tutorial/custom-js-transitions)) - canned library of Svelte transitions
+- Color Picker ([example](https://mantine.dev/core/color-picker/)) - color mixer; import/export hex, rgba, hsl, etc. - [376](https://github.com/Brain-Bones/skeleton/issues/376)
+- Autocomplete ([example](https://mantine.dev/core/autocomplete/)) - provide typeahead suggestions for inputs, etc. - via [377](https://github.com/Brain-Bones/skeleton/issues/377)
+- Transitions ([css](https://svelte.dev/tutorial/custom-css-transitions), [js](https://svelte.dev/tutorial/custom-js-transitions)) - canned library of Svelte transitions - via [374](https://github.com/Brain-Bones/skeleton/issues/374)
 - Date/Time Picker ([example](https://mantine.dev/dates/date-picker/)) - capture date/times or ranges
 - Video Player - wrap HTML5 player, extends features, themed UI
 
