@@ -25,11 +25,10 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Major SvelteKit Update~  - via [96](https://github.com/Brain-Bones/skeleton/issues/96)
 - ~Investigate support for Skeleton + Daisy UI~ - See Docs > Comparison
 - ~Invesgitate support for Skeleton + Flowbite~ - See Docs > Comparison
+- ~README - add banner graphic, improve and extend info~
+- ~Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))~ - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
 - Accessibility (a11y) for visual disabilities and color contrast - via [151](https://github.com/Brain-Bones/skeleton/issues/151)
-- Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/)) - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
 - Design a new and unique brand logo for the Skeleton project
-- README - add banner graphic, improve and extend info
-- Improved state management ([reference](https://joyofcode.xyz/svelte-state-management))
 - I18n/RTL Support - far reaching and best aimed for post-v1.0
 
 ## Documentation
@@ -41,7 +40,7 @@ Improvements targeting the documentation website:
 - ~Improve component docs that support `$$restProps`~
 - Docs site design refresh:
     - ~Improve navigation, layout, and UX~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
-    - Detail Hero - name, import snippet, Github links for comp/docs ([see page top](https://mantine.dev/core/button/))
+    - ~Doc improvements import snippet, Github links for comp/docs~ - via [#302](https://github.com/Brain-Bones/skeleton/issues/302)
     - Table of Contents - easier to navigate individual doc pages ([see page right](https://mantine.dev/core/button/))
     - Site Search - via [Angolia](https://www.algolia.com/) or any free/cheap alternative
 - Tutorials / Videos - these age quickly so best when things are stable; post-v1.0
