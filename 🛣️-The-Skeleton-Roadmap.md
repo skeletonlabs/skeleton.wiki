@@ -27,8 +27,8 @@ These are miscellaneous improvements to the Skeleton project as a whole.
 - ~Invesgitate support for Skeleton + Flowbite~ - See Docs > Comparison
 - ~README - add banner graphic, improve and extend info~
 - ~Support for Tailwind alternatives ([windi](https://windicss.org/) | [unocss](https://uno.antfu.me/))~ - via [152](https://github.com/Brain-Bones/skeleton/issues/152)
+- ~Design a new and unique brand logo for the Skeleton project~
 - Accessibility (a11y) for visual disabilities and color contrast - via [151](https://github.com/Brain-Bones/skeleton/issues/151)
-- Design a new and unique brand logo for the Skeleton project
 - I18n/RTL Support - far reaching and best aimed for post-v1.0
 
 ## Documentation
@@ -42,7 +42,7 @@ Improvements targeting the documentation website:
     - ~Improve navigation, layout, and UX~ - via [158](https://github.com/Brain-Bones/skeleton/issues/158)
     - ~Doc improvements import snippet, Github links for comp/docs~ - via [#302](https://github.com/Brain-Bones/skeleton/issues/302)
     - Table of Contents - easier to navigate individual doc pages  - via [357](https://github.com/Brain-Bones/skeleton/issues/357)
-    - Site Search - via [Angolia](https://www.algolia.com/)
+    - ~Site Search - via [Angolia](https://www.algolia.com/)~
 - Tutorials / Videos - these age quickly so best when things are stable; post-v1.0
 - Blog - allows for long-form content (headless: Dev.to, Ghost, etc)
 
@@ -54,7 +54,7 @@ Improvements and extensions to themes.
 - ~Modular Stylesheets - separate/shareable Tailwind stylesheets for Typography, Forms, etc.~ - via [136](https://github.com/Brain-Bones/skeleton/issues/136)
 - ~Theme Picker + Previews - allow users to preview preset themes immediately~ - via [282](https://github.com/Brain-Bones/skeleton/pull/282)
 - ~Theme Generator Overhaul~ - overhaul and combine into a single component via [278](https://github.com/Brain-Bones/skeleton/pull/278)
-- More Curated Presets - add more presets; generated with [theme generator](https://www.skeleton.dev/guides/themes/generator)
+- ~More Curated Presets - add more presets; generated with [theme generator](https://www.skeleton.dev/guides/themes/generator)~
 
 ## Improvements
 
@@ -64,12 +64,12 @@ Improvements to existing components and utilities.
 - ~SVG Icons - abstract all SVG icons to `/lib/icons.ts`~ via [121](https://github.com/Brain-Bones/skeleton/issues/121)
 - ~Alerts - a minor design update to match Skeleton homepage alert~ - via [141](https://github.com/Brain-Bones/skeleton/issues/141)
 - ~Vitest Config - review options to improve the Vitest config~ - via [144](https://github.com/Brain-Bones/skeleton/issues/144) | [146](https://github.com/Brain-Bones/skeleton/issues/146)
-- Improved automated test coverage and testing "depth" - via [150](https://github.com/Brain-Bones/skeleton/issues/150)
 - ~Conic Gradient - nearly complete, just needs to support color prop values~ - via [203](https://github.com/Brain-Bones/skeleton/issues/203)
 - ~Code Block - implement the “copy button” component~ - via [204](https://github.com/Brain-Bones/skeleton/issues/204)
 - Dialogs - visually display queue dialogs - via [197](https://github.com/Brain-Bones/skeleton/issues/197)
 - Toasts - visually display queued toasts - via [198](https://github.com/Brain-Bones/skeleton/issues/198)
 - Animations - improve animations and transitions for all relevant components - via [374](https://github.com/Brain-Bones/skeleton/issues/374)
+- Improved automated test coverage and testing "depth" - via [150](https://github.com/Brain-Bones/skeleton/issues/150)
 
 ## Components
 
@@ -100,15 +100,15 @@ Implement additional utility features to the library. Utilities are features tha
 
 > Contributors: please review with core maintainers before proceeding.
 
-- Color Picker ([example](https://mantine.dev/core/color-picker/)) - color mixer; import/export hex, rgba, hsl, etc. - [376](https://github.com/Brain-Bones/skeleton/issues/376)
 - Autocomplete ([example](https://mantine.dev/core/autocomplete/)) - provide typeahead suggestions for inputs, etc. - via [377](https://github.com/Brain-Bones/skeleton/issues/377)
+- Color Picker ([example](https://mantine.dev/core/color-picker/)) - color mixer; import/export hex, rgba, hsl, etc. - [376](https://github.com/Brain-Bones/skeleton/issues/376)
 - Transitions ([css](https://svelte.dev/tutorial/custom-css-transitions), [js](https://svelte.dev/tutorial/custom-js-transitions)) - canned library of Svelte transitions - via [374](https://github.com/Brain-Bones/skeleton/issues/374)
 - Date/Time Picker ([example](https://mantine.dev/dates/date-picker/)) - capture date/times or ranges
 - Video Player - wrap HTML5 player, extends features, themed UI
 
 ## Third-Party Tooling
 
-> NOTE: likely Post-v1.0
+> DONE: see Docs > Recommended section in docs
 
 Skeleton will never cover all requires for building a modern web app, however we can provide an opinionated list of tooling that pair well with the library. Perhaps with bonus features such as Tailwind styles, JS snippets, recommended configs, etc.
 
