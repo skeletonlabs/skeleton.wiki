@@ -1,5 +1,7 @@
 > NOTE: since most tasks here are now complete, please check the updated roadmap provided in this discussion thread: https://github.com/Brain-Bones/skeleton/discussions/503
 
+---
+
 The following document provides a roadmap for improving and extending Skeleton going forward. Please be aware that nothing shown here is guaranteed. At any point items may be: added, edited, or even dropped entirely.
 
 The goal is to foster discussion with the community, allow us to gather feedback, and help guide priority. We hope to use this to created milestones similar to [SvelteKit](https://github.com/sveltejs/kit/milestones):
