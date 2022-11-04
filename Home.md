@@ -6,7 +6,8 @@ Here you'll find useful information about the project. Including our project roa
 
 If you have a question, comment, or suggestion for the roadmap. Add it here:
 
-https://github.com/Brain-Bones/skeleton/discussions/79
+- ~~https://github.com/Brain-Bones/skeleton/discussions/79~~
+- Updated: https://github.com/Brain-Bones/skeleton/discussions/503
 
 ## More Support
 
