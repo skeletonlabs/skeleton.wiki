@@ -7,11 +7,9 @@ If you would like to test a pre-production build of Skeleton, please follow the 
 This will create a `.tgz` file.
 
 1. First, ensure you've pulled down all changes and are running the `dev` branch. Do not skip this step.
-2. Run `npm run package` to create a local `/package` directory
-3. Run `cd package` to move into the package directory
-4. Run `npm pack` to generate the `.tgz` file
-5. Run `cd ..` to move back to your root directory
-6. The `.tgz` file can be found via your file browser in the `/package` directory
+2. Run `npm run package` to create a local `/dist` directory
+3. Run `npm pack` to generate the `.tgz` file
+4. The `.tgz` file can be found via your file browser in the root directory
 
 ## Install a Tarball Package
 
@@ -20,13 +18,13 @@ This will create a `.tgz` file.
 When you're prompted to install the Skeleton Package (via NPM install), instead do the following:
 
 1. Drop the `.tgz` file in the root of your project.
-2. In your terminal, run `npm install {nameOfTarballPackage}.tgz --save-dev` (TIP: use TAB key to autocomplete this name)
-3. You'll note your `package.json` will list this version of the package installed as a depdency
-4. Continue with other setup and install instructions for Skeleton for your framework for choice.
+2. Uninstall the public Skeleton package, `npm remove @skeletonlabs/skeleton` 
+3. In your terminal, run `npm install ./{nameOfTarballPackage}.tgz --save-dev` (TIP: use TAB key to autocomplete this name)
+4. You'll note your `package.json` will list this version of the package installed as a dependency
 
 ## Uninstall Tarball Package
 
 If you're done testing and want to switch back to the production version of the package, do the following:
 
 1. Run `npm uninstall {tarballPackage}` (TIP: use TAB key to autocomplete this name)
-2. Install the production package using the production documentation instructions via `npm install ...`
+2. Install the production package using `npm install @skeletonlabs/skeleton`
