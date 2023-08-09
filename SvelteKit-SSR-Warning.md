@@ -6,15 +6,12 @@ Please aware that there are [known issues when using Svelte stores with SSR](htt
 * Modals via `modalStore`
 * Toasts via `toastStore`
 
-In order to prevent these issues, avoid the use of these stores within **SvelteKit Load functions** in your application
-
-## Route Initializations Issues
-
-Likewise, if you need to trigger these stores on route initialization, we advise triggering the `open()` method after the [SvelteKit Browser environment context](https://kit.svelte.dev/docs/modules#$app-environment) is available.
+In order to prevent these issues, Skeleton now requires you to initialize the stores in your root layout using the following:
 
 ```ts
-import { browser } from '$app/environment';
-if (browser) drawerStore.open(settings);
+import { initializeStores } from '@skeletonlabs/skeleton';
+
+ininitializeStores();
 ```
 
 ## Additional Context
