@@ -11,7 +11,7 @@ In order to prevent these issues, Skeleton now requires you to initialize the st
 ```ts
 import { initializeStores } from '@skeletonlabs/skeleton';
 
-ininitializeStores();
+initializeStores();
 ```
 
 ## Additional Context
